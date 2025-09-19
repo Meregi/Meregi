@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Результаты</title>
+</head>
+<body>
+    <h1>Готовые клипы</h1>
+    {% for clip in clips %}
+        <video width="320" height="568" controls>
+            <source src="{{ url_for('static', filename=clip) }}" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <br>
+    {% endfor %}
+    <a href="/">Загрузить еще видео</a>
+</body>
+</html>
